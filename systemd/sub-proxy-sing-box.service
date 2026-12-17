@@ -1,0 +1,13 @@
+[Unit]
+Description=Local subscription proxy bridge for CLIProxyAPI test copy
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/share/omarchy-limits/sub-proxy/bin/sing-box run -c %h/.local/share/omarchy-limits/sub-proxy/config/sing-box.json
+Restart=always
+RestartSec=3
+WorkingDirectory=%h/.local/share/omarchy-limits/sub-proxy
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=CLIProxyAPI
+After=network-online.target
+
+[Service]
+ExecStart=%h/Applications/CLIProxyAPI/cli-proxy-api --config %h/Applications/CLIProxyAPI/config.yaml
+Restart=always
+RestartSec=5
+WorkingDirectory=%h/Applications/CLIProxyAPI
+
+[Install]
+WantedBy=default.target

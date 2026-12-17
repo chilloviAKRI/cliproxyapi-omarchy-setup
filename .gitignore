@@ -1,0 +1,15 @@
+# Never commit credentials or generated runtime state
+*.json.auth
+*.lock
+*.cds
+kv.db
+kv.db.*
+auth/
+.cli-proxy-api/
+.cli-proxy-api-sub-test/
+subscription.txt
+config/sing-box.json
+config/*.generated.json
+logs/
+*.log
+.env

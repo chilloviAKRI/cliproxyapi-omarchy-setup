@@ -1,0 +1,13 @@
+[Unit]
+Description=Omarchy Codex Limits Dashboard
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/share/omarchy-limits/server.py
+Restart=always
+RestartSec=3
+WorkingDirectory=%h/.local/share/omarchy-limits
+
+[Install]
+WantedBy=default.target

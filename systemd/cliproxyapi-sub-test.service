@@ -1,0 +1,13 @@
+[Unit]
+Description=CLIProxyAPI Subscription Test Copy
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/Applications/CLIProxyAPI-SUB-TEST/cli-proxy-api --config %h/Applications/CLIProxyAPI-SUB-TEST/config.yaml
+Restart=always
+RestartSec=5
+WorkingDirectory=%h/Applications/CLIProxyAPI-SUB-TEST
+
+[Install]
+WantedBy=default.target
