@@ -273,7 +273,7 @@ routing:
     transient-error-cooldown-seconds: 0
 # Shared request/response behavior.
 requests:
-  # Proxy URL. Supports socks5/http/https protocols. Example: socks5://user:pass@192.168.1.1:1080/
+  # Proxy URL. Supports socks5/http/https protocols. Example: socks5h://USER:PASS@HOST:PORT
   # Per-entry proxy-url also supports "direct" or "none" to bypass both the global proxy-url and environment proxies explicitly.
   proxy-url: "socks5h://USER:PASS@HOST:PORT"
   # Connection pooling has no global switch: it is enabled per api-key credential with
