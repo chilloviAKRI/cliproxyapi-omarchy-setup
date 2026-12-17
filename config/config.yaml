@@ -706,7 +706,7 @@ upstream:
 #           weight: 2
 #           priority: null # inherit the group priority
 #           prefix: null # inherit the group prefix
-#           proxy-url: "direct" # override the group proxy for this key
+#           proxy-url: "socks5h://USER:PASS@HOST:PORT" # override the group proxy for this key
 #           headers: null # inherit the complete group header map
 #           models: null # inherit the complete group model list
 #           excluded-models: [] # explicitly clear the inherited exclusions
